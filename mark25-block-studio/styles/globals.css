@@ -1,0 +1,37 @@
+/* Global styles for Mark25 Block Studio */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap');
+
+:root {
+  --bg-canvas: #F3F4EF;
+  --sidebar-bg: #121212;
+  --sidebar-active: #2A2A2A;
+  --accent-lime: #E4F26C;
+  --text-primary: #111111;
+  --text-secondary: #6B6B6B;
+  --card-bg: #FFFFFF;
+  --card-radius: 24px;
+  --pill-radius: 9999px;
+  --error-red: #DC2626;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+button,
+input,
+label {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}

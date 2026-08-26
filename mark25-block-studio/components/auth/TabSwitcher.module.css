@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.tabGroup {
+  display: flex;
+  gap: 8px;
+  background-color: transparent;
+  padding: 4px;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: var(--pill-radius);
+  background-color: white;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid #E5E5E5;
+}
+
+.tab:hover:not(.active) {
+  background-color: #f9f9f9;
+}
+
+.tab.active {
+  background-color: var(--sidebar-bg);
+  color: white;
+  border-color: var(--sidebar-bg);
+}

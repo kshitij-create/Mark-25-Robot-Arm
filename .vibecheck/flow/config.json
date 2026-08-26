@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "projectName": "Other",
+  "userName": "developer",
+  "skillLevel": "intermediate",
+  "outputFolder": ".vibecheck/flow",
+  "planningArtifacts": ".vibecheck\\flow\\planning-artifacts",
+  "implementationArtifacts": ".vibecheck\\flow\\implementation-artifacts",
+  "installedAt": "2026-08-23T11:35:47.883Z",
+  "ide": [
+    "cursor"
+  ]
+}

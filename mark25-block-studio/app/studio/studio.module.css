@@ -1,0 +1,169 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+}
+
+.content {
+  flex: 1;
+  margin-left: 76px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 38px 42px 22px;
+  gap: 24px;
+}
+
+.titleContainer {
+  flex: 1;
+}
+
+.title {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  margin: 0;
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.titleIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: var(--accent-lime);
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.mainArea {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  padding: 0 42px 42px;
+  min-height: 0;
+}
+
+.blocklySection {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--card-bg);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+}
+
+.panelHidden {
+  display: none;
+}
+
+.rightRail {
+  flex: 0 0 34%;
+  max-width: 390px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.rightRail::-webkit-scrollbar {
+  width: 4px;
+}
+
+.rightRail::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rightRail::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 2px;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: 19px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid #E5E5E5;
+  text-align: left;
+  font: inherit;
+}
+
+.card:hover:not(.cardActive) {
+  background-color: #f9f9f9;
+  border-color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .mainArea {
+    flex-direction: column;
+    overflow: auto;
+  }
+
+  .rightRail {
+    max-width: none;
+    flex-basis: auto;
+  }
+}
+
+.cardActive {
+  background-color: var(--accent-lime);
+  border-color: var(--accent-lime);
+}
+
+.cardIcon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.cardContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.cardDescription {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.cardActive .cardDescription {
+  color: var(--text-primary);
+  opacity: 0.8;
+}
+
+.cardArrow {
+  font-size: 20px;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.cardActive .cardArrow {
+  color: var(--text-primary);
+}

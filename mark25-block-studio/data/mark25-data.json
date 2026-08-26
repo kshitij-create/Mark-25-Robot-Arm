@@ -1,0 +1,53 @@
+{
+  "superAdmins": [
+    {
+      "username": "superadmin",
+      "passwordHash": "$2b$10$xhS4EzJIQqFdUAs9wLYHO.usn7zP5EhtPAWHgAR6bwM0Y2Lb3kwJy"
+    }
+  ],
+  "schools": [
+    {
+      "code": "SOMH2026",
+      "name": "Test High School",
+      "creationDate": "2026-08-23T11:52:05.482Z"
+    },
+    {
+      "code": "NHYL2026",
+      "name": "Verify School",
+      "creationDate": "2026-08-23T11:53:03.364Z"
+    }
+  ],
+  "schoolAdmins": [
+    {
+      "schoolCode": "SOMH2026",
+      "adminId": "teacher1",
+      "passwordHash": "$2b$10$BuYsyfJcjj7jB9pB1twXheunpqpUaSUK1FseU0N3TVrAorQJtIPoK"
+    },
+    {
+      "schoolCode": "NHYL2026",
+      "adminId": "t1",
+      "passwordHash": "$2b$10$n48FrGe9YCy0/ZP2f06N1u90i/xQ9xyUuPwP8pyKzxiHjjSblWgCq"
+    }
+  ],
+  "students": [
+    {
+      "schoolCode": "SOMH2026",
+      "studentId": "S001",
+      "name": "Alice",
+      "passwordHash": "$2b$10$3jO37wOS6PADWmMW5wtcq.PM.WIeq1f2PyI/ZPWnGljYuOPWdj8IG",
+      "loginCount": 1,
+      "lastLogin": "2026-08-23T11:52:05.902Z"
+    },
+    {
+      "schoolCode": "NHYL2026",
+      "studentId": "V1",
+      "name": "Test",
+      "passwordHash": "$2b$10$7y7WHp/duagmCdtfDHNdD.C4h7dKImcmeR62gIU.PRHi/ERBbIQRq",
+      "loginCount": 0,
+      "lastLogin": null
+    }
+  ],
+  "calibrationLog": [],
+  "runLogs": [],
+  "programs": []
+}

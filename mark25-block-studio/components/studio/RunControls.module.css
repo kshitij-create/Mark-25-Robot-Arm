@@ -1,0 +1,62 @@
+.container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--pill-radius);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.run {
+  background-color: var(--sidebar-bg);
+  color: white;
+}
+
+.run:hover:not(:disabled) {
+  background-color: #000;
+  opacity: 0.9;
+}
+
+.run:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.stop {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid #E5E5E5;
+}
+
+.stop:hover:not(:disabled) {
+  background-color: #f9f9f9;
+  border-color: var(--text-secondary);
+}
+
+.stop:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.error {
+  width: 100%;
+  max-width: 360px;
+  margin: 4px 0 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: #fff1f1;
+  color: var(--error-red);
+  font-size: 11px;
+  line-height: 1.4;
+}

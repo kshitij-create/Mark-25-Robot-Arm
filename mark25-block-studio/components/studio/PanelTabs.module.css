@@ -1,0 +1,40 @@
+.container {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0 42px 20px;
+}
+
+.tabGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.tab {
+  padding: 9px 17px;
+  border: 1px solid #E5E5E5;
+  border-radius: var(--pill-radius);
+  background-color: white;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  transition: all 0.2s;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding-inline: 20px;
+    overflow-x: auto;
+  }
+}
+
+.tab:hover:not(.active) {
+  background-color: #f9f9f9;
+}
+
+.tab.active {
+  background-color: var(--sidebar-bg);
+  color: white;
+  border-color: var(--sidebar-bg);
+}
