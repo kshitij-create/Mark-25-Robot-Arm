@@ -172,21 +172,3 @@ simulation — with no hardware attached at all. To drive a real arm:
    firmware signals completion the instant the function returns.
 3. In the studio, click **Connect Hardware** (Chrome/Edge only) and pick
    the ESP32-S3 from the browser's device picker.
-
----
-
-## Known limitations
-
-- Local-network only by design — no cloud hosting.
-- "Online" status reflects a valid session token, not an open tab; a
-  closed tab still shows Online until the 12-hour token expires.
-- The JSON-file database targets classroom scale (dozens to a few
-  hundred students), not a full SQL database.
-- Hardware motor control ships as a tested protocol/handshake skeleton —
-  real motor-driving code must be wired in per your specific hardware.
-
----
-
-## License
-
-Add your chosen license here (e.g. MIT) before publishing.
